@@ -22,7 +22,7 @@ Follow the official [Miniconda installation guide](https://www.anaconda.com/docs
    install_pychrono_windows.bat
    ```
 
-4. ➡️ [Skip to Step 5: Copy the Demos and Test the Installation](#📁-5-copy-the-demos-and-test-the-installation)
+4. ➡️ [Skip to Step 5: Copy the Demos and Test the Installation](#-step-5-copy-the-demos-and-test-the-installation)
 
 ---
 
@@ -41,7 +41,7 @@ Follow the official [Miniconda installation guide](https://www.anaconda.com/docs
    ./install_pychrono_linux.sh
    ```
 
-4. ➡️ [Skip to Step 6: Run the Code](#🚦-6-run-the-code)
+4. ➡️ [Skip to Step 6: Run the Code](#-step-6-run-the-code)
 
 ---
 
@@ -80,7 +80,7 @@ Follow the official [Miniconda installation guide](https://www.anaconda.com/docs
    export PYTHONPATH=$(conda info --base)/envs/chrono/share/chrono/python
    ```
 
-8. ➡️ [Skip to Step 6: Run the Code](#🚦-6-run-the-code)
+8. ➡️ [Skip to Step 6: Run the Code](#-step-6-run-the-code)
 
 > [!NOTE]  
 > Steps 4-7 need to be run every time you want to use pychrono.
@@ -148,7 +148,8 @@ cd ~/Downloads
 conda install pychrono-8.0.0-py310_2471.tar.bz2
 ```
 
-> 🧠 **Note (macOS users)**: You may also need to set the `PYTHONPATH`:
+> [!NOTE]
+> **macOS users**: You may also need to set the `PYTHONPATH`:
 
 ```bash
 export PYTHONPATH=$HOME/miniconda3/envs/chrono/share/chrono/python
@@ -156,7 +157,7 @@ export PYTHONPATH=$HOME/miniconda3/envs/chrono/share/chrono/python
 
 ---
 
-## 📁 5. Copy the Demos and Test the Installation
+## 📁 Step 5: Copy the Demos and Test the Installation
 
 1. Navigate to the folder where you want to save the demo files:
 
@@ -180,7 +181,7 @@ export PYTHONPATH=$HOME/miniconda3/envs/chrono/share/chrono/python
 
 ---
 
-## 🚦 6. Run the Code
+## 🚦 Step 6: Run the Code
 
 1. Clone the repository:
 
