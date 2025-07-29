@@ -157,7 +157,7 @@ export PYTHONPATH=$HOME/miniconda3/envs/chrono/share/chrono/python
 
 ---
 
-## 📁 Step 5: Copy the Demos and Test the Installation
+### 📁 Step 5: Copy the Demos and Test the Installation
 
 1. Navigate to the folder where you want to save the demo files:
 
@@ -181,7 +181,7 @@ export PYTHONPATH=$HOME/miniconda3/envs/chrono/share/chrono/python
 
 ---
 
-## 🚦 Step 6: Run the Code
+### 🚦 Step 6: Run the Code
 
 1. Clone the repository:
 
