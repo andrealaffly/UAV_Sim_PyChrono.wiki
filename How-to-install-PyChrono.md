@@ -14,8 +14,8 @@ Follow the official [Miniconda installation guide](https://www.anaconda.com/docs
 
 ### ✅ Windows Users
 
-1. Download the file `install_pychrono_windows.txt`.
-2. Rename it to `install_pychrono_windows.bat`.
+1. Download the file `install/install_pychrono_windows.txt`.
+2. Rename it to `install/install_pychrono_windows.bat`.
 3. Open **Command Prompt** and run:
 
    ```bash
@@ -28,7 +28,7 @@ Follow the official [Miniconda installation guide](https://www.anaconda.com/docs
 
 ### ✅ Linux Users
 
-1. Download the file `install_pychrono_linux.sh`.
+1. Download the file `install/install_pychrono_linux.sh`.
 2. Open a terminal and make the script executable:
 
    ```bash
@@ -47,7 +47,7 @@ Follow the official [Miniconda installation guide](https://www.anaconda.com/docs
 
 ### ✅ MacOS Users
 
-1. Download the file `install_pychrono_macos.sh`.
+1. Download the file `install/install_pychrono_macos.sh`.
 2. Open a terminal and make the script executable:
 
    ```bash
