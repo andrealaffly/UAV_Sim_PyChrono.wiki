@@ -253,12 +253,6 @@ This example uses a quadrotor biplane designed at the Advanced Control Systems L
 
 ---
 
-## 📝 License
-
-The Chrono Project SolidWorks plug-in is licensed under the BSD 3-Clause License. See the [![BSD License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://github.com/projectchrono/chrono-solidworks/blob/master/LICENSE) for details.
-
----
-
 <!--
 # Additional Comments
 
