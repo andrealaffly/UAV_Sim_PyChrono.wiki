@@ -1,4 +1,4 @@
-# Chrono SolidWorks Plugin – Improved Installation and Usage Instructions
+# Chrono SolidWorks plugin – Installation and usage instructions
 
 The [Chrono::SolidWorks](https://api.projectchrono.org/8.0.0/chrono_solidworks_installation.html) add-in enables direct export of SolidWorks assemblies for multibody simulation in the PyChrono environment.
 
