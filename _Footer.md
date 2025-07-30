@@ -1,2 +1,2 @@
-📌 **UAV_Sim_PyChrono** — A PyChrono-based high-fidelity simulator for UAVs  
-🔧 Developed by [Mattia Gramuglia](https://github.com/mattia-gramuglia) and [Andrea L'Afflitto](https://github.com/andrealaffly)  
+**UAV_Sim_PyChrono** — A PyChrono-based high-fidelity simulator for UAVs  
+Developed by [Mattia Gramuglia](https://github.com/mattia-gramuglia) and [Andrea L'Afflitto](https://github.com/andrealaffly)  
