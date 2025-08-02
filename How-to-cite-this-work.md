@@ -26,7 +26,7 @@
 
 **Plain text citation:**
 
-> Mattia Gramuglia and Andrea L'Afflitto. "A PyChrono-based high-fidelity simulator for UAVs," https://github.com/andrealaffly/UAV_Sim_PyChrono. Accessed: 2025-07-29.
+> Mattia Gramuglia and Andrea L'Afflitto. "A {PyChrono}-based high-fidelity simulator for UAVs," https://github.com/andrealaffly/UAV_Sim_PyChrono. Accessed: 2025-07-29.
 
 **BibTeX:**
 ```bibtex
