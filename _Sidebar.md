@@ -14,6 +14,6 @@
 - [SolidWorks plugin](solidworks-plugin)
 
 ## 📑 Publications
-- [Publications](publications)
+- [Related Publications](publications)
 - [How to cite this work](how-to-cite-this-work)
 
