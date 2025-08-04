@@ -48,7 +48,7 @@ Your contributions and insights are invaluable! Explore this wiki and the preloa
 ---
 
 <p align="center">
-  <img src="https://github.com/andrealaffly/UAV_Sim_PyChrono/raw/main/docs/assets/vt_logo.png" alt="Virginia Tech ACSL Logo" height="60"/>
+  <img src="https://github.com/andrealaffly/UAV_Sim_PyChrono/blob/main/Images/ACSL_Logo_2.png" alt="Virginia Tech ACSL Logo" height="60"/>
 </p>
 
 <p align="center">
