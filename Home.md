@@ -1,16 +1,57 @@
-Welcome to the UAV_Sim_PyChrono wiki!
+<p align="center">
+  <img src="https://github.com/andrealaffly/UAV_Sim_PyChrono/raw/main/docs/assets/uav_logo.png" alt="UAV Sim PyChrono Logo" height="120"/>
+</p>
 
-> [!NOTE]  
-> Highlights information that users should take into account, even when skimming.
+<h1 align="center">
+  <img src="https://img.shields.io/github/stars/andrealaffly/UAV_Sim_PyChrono?style=social" alt="GitHub Stars"/>
+  <img src="https://img.shields.io/github/forks/andrealaffly/UAV_Sim_PyChrono?style=social" alt="GitHub Forks"/>
+  <img src="https://img.shields.io/github/repo-size/andrealaffly/UAV_Sim_PyChrono" alt="Repo Size"/>
+</h1>
 
-> [!TIP]
-> Optional information to help a user be more successful.
+---
 
-> [!IMPORTANT]  
-> Crucial information necessary for users to succeed.
+<p align="center">
+  <b>Welcome to the wiki of <a href="https://github.com/andrealaffly/UAV_Sim_PyChrono">UAV_Sim_PyChrono</a></b><br>
+  <em>A PyChrono-based high-fidelity simulator for UAVs</em>
+</p>
 
-> [!WARNING]  
-> Critical content demanding immediate user attention due to potential risks.
+---
 
-> [!CAUTION]
-> Negative potential consequences of an action.
+# 🚁 Motivation
+
+The scope of this simulator is to **bridge the gap between control theory and its application to UAV control systems**.
+
+Multi-rotor UAVs, due to their relative simplicity and popular PID controllers, have been the focus for direct coding, testing, and tuning of control systems. However, as UAVs take on **more complex missions**—from last-mile delivery, exerting contact forces on surfaces, to transporting shared loads—the need for advanced control systems and rigorous testing grows.
+
+Testing directly on hardware can be risky and inefficient. This simulator leverages the **high-fidelity physics engine [PyChrono](https://github.com/projectchrono)** to enable realistic simulation of UAV dynamics and control.
+
+> ✨ **Real-world success:** We tuned a PID controller using this simulator and successfully transferred gains to a real UAV, achieving a stable first takeoff! Minimal additional tuning was required—a testament to the simulator's fidelity.
+
+---
+
+# 🧑‍🔬 About the Project
+
+The principal investigator of ACSL (Advanced Control Systems Lab) at Virginia Tech, Dr. L'Afflitto, champions the open sharing of research outcomes. Sometimes, peer-reviewed papers just aren't enough! This project is a step toward greater transparency and collaboration.
+
+---
+
+# 🤝 Get Involved
+
+We hope the **aerospace and controls community** finds this project useful. Please:
+
+- Upload new control systems
+- Add features
+- Share constructive feedback
+
+Your contributions and insights are invaluable! Explore this wiki and the preloaded examples to get started.
+
+---
+
+<p align="center">
+  <img src="https://github.com/andrealaffly/UAV_Sim_PyChrono/raw/main/docs/assets/vt_logo.png" alt="Virginia Tech ACSL Logo" height="60"/>
+</p>
+
+<p align="center">
+  <b>Enjoy exploring UAV_Sim_PyChrono!</b> <br>
+  <em>Let's elevate UAV research together.</em>
+</p>
