@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Images/PyChrono_Simulator_Logo.png" alt="UAV Sim PyChrono Logo" height="120"/>
+  <img src="https://github.com/andrealaffly/UAV_Sim_PyChrono/blob/main/Images/PyChrono_Simulator_Logo.png" alt="UAV Sim PyChrono Logo" height="120"/>
 </p>
 
 <h1 align="center">
