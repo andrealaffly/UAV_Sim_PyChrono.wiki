@@ -12,7 +12,7 @@
 
 <p align="center">
   <b>Welcome to the wiki of <a href="https://github.com/andrealaffly/UAV_Sim_PyChrono">UAV_Sim_PyChrono</a></b><br>
-  <em>A PyChrono-based high-fidelity simulator for UAVs</em>
+  <em>A PyChrono-Based High-Fidelity Simulator for UAVs</em>
 </p>
 
 ---
