@@ -21,11 +21,11 @@
 
 The scope of this simulator is to **bridge the gap between control theory and its application to UAV control systems**.
 
-Multi-rotor UAVs, due to their relative simplicity and popular PID controllers, have been the focus for direct coding, testing, and tuning of control systems. However, as UAVs take on **more complex missions**—from last-mile delivery, exerting contact forces on surfaces, to transporting shared loads—the need for advanced control systems and rigorous testing grows.
+Multi-rotor UAVs, due to their relative simplicity and the simplicity of popular controllers for UAVs such as PID (proportional-integral-derivative), have been the focus for direct coding, testing, and tuning of control systems. However, as UAVs take on **more complex missions**—from last-mile delivery, exerting contact forces on surfaces, to transporting shared loads—the need for advanced control systems and rigorous testing grows.
 
 Testing directly on hardware can be risky and inefficient. This simulator leverages the **high-fidelity physics engine [PyChrono](https://github.com/projectchrono)** to enable realistic simulation of UAV dynamics and control.
 
-> ✨ **Real-world success:** We tuned a PID controller using this simulator and successfully transferred gains to a real UAV, achieving a stable first takeoff! Minimal additional tuning was required—a testament to the simulator's fidelity.
+> ✨ **Real-world success:** We tuned a PID controller using this simulator and successfully transferred gains to a real UAV, achieving a stable first takeoff! Minimal additional tuning was required—a testament to the simulator's fidelity. This achievement enthused us and motivated us to invest in this long-term project.
 
 ---
 
@@ -37,7 +37,7 @@ The principal investigator of ACSL (Advanced Control Systems Lab) at Virginia Te
 
 # 🤝 Get Involved
 
-We hope the **aerospace and controls community** finds this project useful. Please:
+We hope the **aerospace community** and the **controls community** may find this project useful. Please:
 
 - Upload new control systems
 - Add features
