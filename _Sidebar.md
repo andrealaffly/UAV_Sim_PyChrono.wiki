@@ -18,4 +18,5 @@
 - [How to cite this work](how-to-cite-this-work)
 
 ## ⏳History and Fun Facts
+- [Milestones of this Simulator](History_of_Simulator)
 
