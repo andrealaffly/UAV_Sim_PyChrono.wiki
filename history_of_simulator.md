@@ -1,9 +1,11 @@
 # Chronology
 
 ## Jump to Year
-- [2025](#2025)
-- [2024](#2024)
-- [2023](#2023)
+- [Chronology](#chronology)
+  - [Jump to Year](#jump-to-year)
+    - [2025](#2025)
+    - [2024](#2024)
+    - [2023](#2023)
 
 ---
 
@@ -18,7 +20,7 @@
   The paper [Two-layer Adaptive Funnel MRAC with Applications to the Control of Multi-Rotor UAVs](https://lafflitto.com/Documents/LAfflitto_RoMoCo_2024.pdf) by M. Gramuglia, G. M. Kumar, and A. L'Afflitto is presented at the International Workshop on Robot Motion and Control in Poznan, Poland.
 
 - **April 2024**  
-  The paper [Adaptivecontrol for hybriddynamicalsystemswithuser-defined rate of convergence](https://lafflitto.com/Documents/LAfflitto_Two_Layer_Hybrid_MRAC.pdf) by M. Gramuglia, G. M. Kumar, and A. L'Afflitto is published in the Journal of the Franklin Institute; Vol. 361, no. 9.
+  The paper [Adaptive Control for Hybrid Dynamical Systems with User-Defined Rate of Convergence](https://lafflitto.com/Documents/LAfflitto_Two_Layer_Hybrid_MRAC.pdf) by M. Gramuglia, G. M. Kumar, and A. L'Afflitto is published in the Journal of the Franklin Institute; Vol. 361, no. 9.
 
 - **January 2024**  
   The paper [A Hybrid Model Reference Adaptive Control System for Multi-Rotor Unmanned Aerial Vehicles](https://lafflitto.com/Documents/LAfflitto_X8_Hybrid_MRAC_Control_AIAA_Conference.pdf) by M. Gramuglia, G. M. Kumar, and A. L'Afflitto is presented at AIAA SciTech in Orlando, FL.
