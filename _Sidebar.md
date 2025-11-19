@@ -5,7 +5,7 @@
 ## 📦 Setup
 - [How to Install PyChrono](how-to-install-pychrono)
 - [SolidWorks Plugin](solidworks-plugin)
-- [PyChrono Migration Guide (v8.0 to v9.0.1)](PyChrono-unofficial-migration-guide)
+- [PyChrono Migration Guide (v8.0 to v9.0.1)](PyChrono-migration-guide)
 
 ## 📑 Publications
 - [Related Publications](publications)

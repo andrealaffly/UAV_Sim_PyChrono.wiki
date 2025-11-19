@@ -1,6 +1,6 @@
-# **PyChrono unofficial migration guide from v8.0 to v9.0.1**
+# **PyChrono migration guide from v8.0 to v9.0.1**
 
-This unofficial guide aims to provide support in upgrading PyChrono version from v8.0 to v9.0.1. Several functions changed their name, and some changed their arguments too. PyChrono 9 introduces a new collision system, therefore small variations in the simulation are expected.
+This guide aims to provide support in upgrading PyChrono version from v8.0 to v9.0.1. Several functions changed their name, and some changed their arguments too. PyChrono 9 introduces a new collision system, therefore small variations in the simulation are expected.
 
 Official documentation for PyChrono v8.0 can be found [here](https://api.projectchrono.org/8.0.0/).
 
