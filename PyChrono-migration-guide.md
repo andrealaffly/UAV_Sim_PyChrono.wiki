@@ -104,7 +104,7 @@ body_1.<ChBody_function>
 
     | PyChrono 8.0                 | PyChrono 9.0.1                            |
     |:-----------------------------|:------------------------------------------|
-    | Empty_forces_accumulators () | AddAccumulator() <br> EmptyAccumulator(0) |
+    | Empty_forces_accumulators()  | AddAccumulator() <br> EmptyAccumulator(0) |
 
 
 
