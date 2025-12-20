@@ -3,13 +3,26 @@
 ## Jump to Year
 - [Chronology](#chronology)
   - [Jump to Year](#jump-to-year)
+    - [2026](#2026)
     - [2025](#2025)
     - [2024](#2024)
     - [2023](#2023)
 
 ---
 
+### 2026
+- **January 2026**
+  The paper [[A Robust Multi-Constraint Funnel MRAC System with Applications to Autonomous Multi-Rotor UAVs Transporting Payloads Connected by Ropes](https://lafflitto.com/Documents/LAfflitto_2026_AIAA_SciTech_Paper.pdf),](https://lafflitto.com/Documents/LAfflitto_2026_AIAA_SciTech_Paper.pdf) by M. Gramuglia and A. L'Afflitto is presented at the AIAA SciTech in Orlando, FL.
+
+---
+
 ### 2025
+- **December 2025**  
+  UAV_Sim_PyChrono has been upgraded to be compatible with Chrono 9.0.0. Numerical simulations and videos are now much faster. 
+
+- **November 2025**  
+  A funnel model reference adaptive control system has been added to the suite of controllers. 
+
 - **January 2025**  
   The paper  [An Open-Source Framework to Design, Tune, and Fly Nonlinear Control Systems for Autonomous UAVs](https://lafflitto.com/Documents/LAfflitto_Control_System_AIAA_Conference.pdf) by M. Gramuglia, G. M. Kumar, and A. L'Afflitto is presented at AIAA SciTech in Orlando, FL.
 
