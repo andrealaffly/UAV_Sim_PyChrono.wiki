@@ -25,6 +25,14 @@
 
   UAV_Sim_PyChrono now enables simulations with flexible ropes.
 
+- **October 2025**  
+  An adaptive error-bounding control technique has been added to the suite of controllers.
+
+- **September 2025**  
+  A hybrid model reference adaptive control system has been added to the suite of controllers.
+
+  A hybrid two-layer model reference adaptive control system has been added to the suite of controllers.
+
 - **January 2025**  
   The paper  [An Open-Source Framework to Design, Tune, and Fly Nonlinear Control Systems for Autonomous UAVs](https://lafflitto.com/Documents/LAfflitto_Control_System_AIAA_Conference.pdf) by M. Gramuglia, G. M. Kumar, and A. L'Afflitto is presented at AIAA SciTech in Orlando, FL.
 
