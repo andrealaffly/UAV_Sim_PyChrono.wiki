@@ -41,7 +41,7 @@ The principal investigator of ACSL (Advanced Control Systems Lab) at Virginia Te
 
 > Payloads connected to the UAV by flexible ropes can be included. Chrono's finite-element analysis tools guarantee high-quality simulations
 
-> A growing array of control systems, which includes
+> A growing set of control systems, which includes
 
 * Proportional-integral-derivative control
 * Robust model reference adaptive control
