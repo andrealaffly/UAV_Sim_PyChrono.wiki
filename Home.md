@@ -35,6 +35,14 @@ The principal investigator of ACSL (Advanced Control Systems Lab) at Virginia Te
 
 ---
 
+# ⭐🧩 Key features
+
+> Balls that are free to roll in a case can be used as payloads. Payload dropping feature enabled
+
+> Payloads connected to the UAV by flexible ropes can be included. Chrono's finite-element analysis tools guarantee high-quality simulations
+
+---
+
 # 🤝 Get Involved
 
 We hope the **aerospace community** and the **controls community** may find this project useful. Please:
