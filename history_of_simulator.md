@@ -22,6 +22,7 @@
 
 - **November 2025**  
   A funnel model reference adaptive control system has been added to the suite of controllers. 
+
   UAV_Sim_PyChrono now enables simulations with flexible ropes.
 
 - **January 2025**  
