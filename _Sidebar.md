@@ -9,6 +9,7 @@
 
 ## 📑 Publications
 - [Related Publications](publications)
+- [Related Videos](videos)
 - [How to Cite this Work](how-to-cite-this-work)
 
 ## ⏳History and Fun Facts
