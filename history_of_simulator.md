@@ -12,7 +12,7 @@
 
 ### 2026
 - **January 2026**
-  The paper [[A Robust Multi-Constraint Funnel MRAC System with Applications to Autonomous Multi-Rotor UAVs Transporting Payloads Connected by Ropes](https://lafflitto.com/Documents/LAfflitto_2026_AIAA_SciTech_Paper.pdf) by M. Gramuglia and A. L'Afflitto, is presented at the AIAA SciTech in Orlando, FL.
+  The paper [A Robust Multi-Constraint Funnel MRAC System with Applications to Autonomous Multi-Rotor UAVs Transporting Payloads Connected by Ropes](https://lafflitto.com/Documents/LAfflitto_2026_AIAA_SciTech_Paper.pdf) by M. Gramuglia and A. L'Afflitto, is presented at the AIAA SciTech in Orlando, FL.
 
 ---
 
