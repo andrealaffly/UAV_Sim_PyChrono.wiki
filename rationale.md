@@ -1,12 +1,32 @@
-## Why a Control-Oriented Simulator for UAVs?
+### Why a Control-Oriented Simulator for UAVs?
 
 Here is a brief account of the rationale that led us to create [UAV_Sim_PyChrono](https://github.com/andrealaffly/UAV_Sim_PyChrono).  Any constructive feedback on this discussion is quite welcome. 
 
-# Desired features of a simulator for testing and tuning control systems for UAVs
+## Desired features of a simulator for testing and tuning control systems for UAVs
 
 A simulator that supports both the testing and the tuning of control systems for UAVs should
 
-- Closely capture the dynamics of the vehicle and its payload;
-- Capture a variety of effects, ranging from contact forces and moments (as it occurs in sensor placement missions) to the deformability of components (as it occurs when transporting payloads connected by ropes) and the presence of fluid payloads with reasonably minimal effort on the user’s part;
+- closely capture the dynamics of the vehicle and its payload;
+- capture a variety of effects, ranging from contact forces and moments (as it occurs in sensor placement missions) to the deformability of components (as it occurs when transporting payloads connected by ropes) and the presence of fluid payloads with reasonably minimal effort on the user’s part;
 - account for detailed geometric and inertial properties of the vehicle to be imported, for instance, from CAD models or other reliable sources; and
 - be open-source to maximize transparency.
+
+## Available simulators (as of 2025)
+
+# The MATLAB UAV Toolbox
+The MATLAB UAV Toolbox offers a compelling solution for less experienced users, since it seamlessly integrates sufficiently realistic computer graphics with the comfortable interface of Simulink and the vast array of MATLAB’s functions. The realism of the underlying physics engines is relatively low because they are based on the direct implementation of Newton’s and Euler’s laws under rigid model assumptions. Ad-hoc modifications to the underlying physics engine are typically the result of direct implementations of analytical models, based on the application of fundamental physical principles to free rigid body models. Hence, UAV Toolbox appears unsuitable for advanced testing and tuning of control systems.
+
+# AirSim
+AirSim is a Microsoft®-developed platform based on the PhysX® physics engine and Unreal Engine®. This software package demonstrates exceptional rendering capabilities, and its strength lies in the ability to generate highly reliable on-board camera data for use in deep learning, computer vision, and reinforcement learning algorithms. However, being based on PhysX, its dynamical model is unable to describe the UAV behavior accurately since, for example, it does not take into account the Coriolis force. The underlying physics engine can be improved by ad-hoc modifications, which are usually the result of direct implementations of analytical models based on the direct application of first principles of physics on rigid bodies. Therefore, AirSim is unsuitable for testing and tuning control systems.
+
+# FlightGear
+FlightGear is an advanced flight simulator developed mainly for fixed-wing aircraft. One of the underlying flight dynamics models is JSBSim®, which lays its foundations on data from look-up tables produced by means of experimental data. YASim® is another flight dynamics model that can be used in FlightGear, and, although it does not consider experimental data, it exploits the geometric and inertia characteristics of the aircraft to compute the forces and moments acting on it. Undoubtedly, FlightGear provides a good simulator for aircraft, but it lacks important features like the possibility to take contacts into account. Additionally, modeling deformable parts, such as ropes, is not yet possible.
+
+# RotorS
+RotorS is a micro-aerial vehicle simulation framework designed to test estimators and controllers for multi-rotor UAVs and produce results that are sufficiently close to those that could be obtained from actual experiments. Some examples of successful implementations of RotorS are given [here](). However, RotorS relies on the Gazebo® physics engine, which is unable to simulate collisions with good accuracy and the dynamics of deformable objects and fluid-solid interactions.
+
+# Flightmare
+Flightmare and FlightGoggles appear to be the two most advanced simulators developed specifically for multi-rotor UAVs. The high fidelity of these two simulators is ensured by the fact that they require the collection of data on the UAV using a motion capture system and the IMU aboard the aircraft to emulate. Thus, Flightmare and FlightGoggles are unsuitable for testing a controller’s performance before any experimental attempt.
+
+## Why PyChrono as a physics engine?
+[Chrono](https://projectchrono.org/) and its Python-wrapped version are explicitly designed to accurately simulate the dynamics of multi-body systems, including multi-body interactions, the effect of elastic elements, and solid-fluid interactions. As shown on their website, there is a very tight concordance of results produced by Chrono and results produced by MSC Adams® and experiments.  Furthermore, PyChrono is considered state-of-the-art in the terrestrial robotics community. 
