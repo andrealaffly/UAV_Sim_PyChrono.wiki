@@ -12,6 +12,9 @@
 - [Related Videos](videos)
 - [How to Cite this Work](how-to-cite-this-work)
 
+## 📜 Rationale
+- [Why A Control-Oriented Simulator](rationale)
+
 ## ⏳History and Fun Facts
 - [Milestones of this Simulator](history_of_simulator)
 
