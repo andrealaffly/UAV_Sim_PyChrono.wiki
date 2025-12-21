@@ -1,0 +1,1 @@
+[Why A Control-Oriented Simulator](rationale)
