@@ -15,6 +15,6 @@
 ## 📜 Rationale
 - [Why A Control-Oriented Simulator](Why-a-Control%E2%80%90Oriented-Simulator-for-UAVs%3F)
 
-## ⏳History and Fun Facts
+## ⏳ History and Fun Facts
 - [Milestones of this Simulator](history_of_simulator)
 
