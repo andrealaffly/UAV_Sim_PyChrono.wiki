@@ -7,6 +7,9 @@
 - [SolidWorks Plugin](solidworks-plugin)
 - [PyChrono Migration Guide (v8.0 to v9.0.1)](PyChrono-migration-guide)
 
+## 🧪 Examples & Tutorials
+- [How to Setup New Drone](UAV-Utility.md)
+
 ## 📑 Publications
 - [Related Publications](publications)
 - [Related Videos](videos)
