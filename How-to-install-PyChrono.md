@@ -102,7 +102,7 @@ conda config --add channels http://conda.anaconda.org/conda-forge
 ### 🔧 Step 2: Create a new Conda environment
 
 ```bash
-conda create -n chrono python=3.10
+conda create -n chrono python=3.12
 ```
 
 Activate the environment:
@@ -124,11 +124,13 @@ conda deactivate
 ### 🔧 Step 3: Install PyChrono dependencies
 
 ```bash
-conda install -c conda-forge numpy=1.24.0
+conda install -c conda-forge numpy=2.3.5
 conda install -c conda-forge matplotlib
 conda install -c conda-forge irrlicht=1.8.5
 conda install -c conda-forge pytz
 conda install -c conda-forge scipy
+conda install -c conda-force pyyaml
+pip install ruamel.yaml deap pymoo
 ```
 
 ---
@@ -137,15 +139,15 @@ conda install -c conda-forge scipy
 
 Visit the [package repo](https://anaconda.org/projectchrono/pychrono/files?page=3) and download the correct version for your platform:
 
-- **macOS**: `osx-arm64/pychrono-8.0.0-py310_2471.tar.bz2`
-- **Windows**: `win-64/pychrono-8.0.0-py310_0.tar.bz2`
-- **Linux**: `linux-64/pychrono-8.0.0-py310_0.tar.bz2`
+- **macOS**: `osx-arm64/pychrono-9.0.1-py312h70deae4_6418.conda`
+- **Windows**: `win-64/pychrono-9.0.1-py312h84d2775_6211.conda`
+- **Linux**: `linux-64/pychrono-9.0.1-py312hf1de3a3_6463.conda`
 
-After downloading, navigate to the folder (e.g., Downloads) and run:
+After downloading, open a terminal, change to the directory where the file was saved (for example, ~/Downloads), and install it (Linux example shown):
 
 ```bash
 cd ~/Downloads
-conda install pychrono-8.0.0-py310_2471.tar.bz2
+conda install pychrono-9.0.1-py312hf1de3a3_6463.conda
 ```
 
 > [!NOTE]

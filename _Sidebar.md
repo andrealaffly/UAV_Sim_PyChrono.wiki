@@ -8,7 +8,7 @@
 - [PyChrono Migration Guide (v8.0 to v9.0.1)](PyChrono-migration-guide)
 
 ## 🧪 Examples & Tutorials
-- [How to Setup New Drone](UAV-Utility.md)
+- [How to Setup New Drone](UAV-Utility)
 
 ## 📑 Publications
 - [Related Publications](publications)
