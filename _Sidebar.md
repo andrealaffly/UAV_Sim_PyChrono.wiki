@@ -16,7 +16,7 @@
 - [How to Cite this Work](how-to-cite-this-work)
 
 ## 📜 Rationale
-- [Why A Control-Oriented Simulator](Why-a-Control-Oriented-Simulator-for-UAVs)
+- [Why A Control-Oriented Simulator](Why-a-Control-Oriented-Simulator)
 
 ## ⏳ History and Fun Facts
 - [Milestones of this Simulator](history_of_simulator)
