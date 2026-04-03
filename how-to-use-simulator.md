@@ -47,7 +47,7 @@ From the repository root:
 ```bash
 python main.py
 ```
-![simulation_console](Images/simulation_console.png)
+![simulation_console](images/simulation_console.png)
 The visualization window will pop up showing the real-time simulation.
 
 **Note:**
@@ -56,7 +56,7 @@ The visualization has some issues on macOS with PyChrono 9.0.1. Please run the s
 python main.py --visualize false
 ```
 
-![simulation_visualization](Images/visualization.png)
+![simulation_visualization](images/visualization.png)
 
 You can configure the simulator either by editing `acsl_pychrono/config/config.py` for consistent runs or by using CLI flags for a single run.
 
@@ -272,22 +272,22 @@ To visualize simulation performance, the [ACSL-flightstack-accessories](https://
 Locate the `.mat` log files as discussed in [Section 7](#7-logs-and-outputs), then move or copy them into `ACSL-flightstack-accessories/pychrono/<YYYY>/<MM>/<YYYYMMDD>/[Name of Controller]/workspaces`, which follows the simulator naming pattern.
 Then add both `_LOGS_PLOTTER` and `pychrono` folders and their subfolders to the MATLAB path.
 
-![Add_to_Path](Images/pychrono_add_to_path.png)
+![Add_to_Path](images/pychrono_add_to_path.png)
 
 ### 10.2 Use the plotter
 Open `_LOGS_PLOTTER/PyChrono_PLOTTER.m`, then modify the **line 22, line 25 and line 29** as shown in the screenshot below matching the file path to load the log you want to inspect into the workspace.
 
 For the plotter, instead of running the whole script, locate the function you want to run, click it, and use the keyboard shortcut `Shift + Enter` to run the selected part.
 
-![load_workspace](Images/load_workspace.png)
+![load_workspace](images/load_workspace.png)
 
 After loading the workspace, you should see this:
 
-![workspace](Images/workspace.png)
+![workspace](images/workspace.png)
 
 <!--- To quickly understand performance, it is recommended to plot the L2 norms of outer-loop and inner-loop tracking errors first.
 
-![L2_norm_plotter](Images/L2_norm_plotter.png) --->
+![L2_norm_plotter](images/L2_norm_plotter.png) --->
 
 
 ## 11. Common issues and fixes
@@ -305,7 +305,7 @@ conda list
 ### Viewer issues on headless or remote sessions
 For MacOS users, if you see the following output when running the simulator:
 
-![visualization_error_console](Images/visualization_error.png)
+![visualization_error_console](images/visualization_error.png)
 
 It is an issue with `PyChrono` 9.0.1 on MacOs, please run with `--visualize false`.
 
