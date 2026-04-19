@@ -1,4 +1,4 @@
-# UAV Simulator User Guide
+# User Guide
 
 This guide explains how to run and customize the core PyChrono-based UAV simulator in this repository.
 
@@ -27,7 +27,7 @@ This guide explains how to run and customize the core PyChrono-based UAV simulat
   
 
 ## 1. Overview
-`UAV_Sim_PyChrono` is a high-fidelity PyChrono-based simulator designed for multi-rotor UAVs (uncrewed aerial vehicles) with an array of available control solutions. The control architecture is grouped into an outer loop for translational dynamics and an inner loop for rotational dynamics, which are governed by nonlinear equations of motion.
+`UAV_Sim_PyChrono` is a high-fidelity PyChrono-based simulator designed for multi-rotor UAVs (uncrewed aerial vehicles) with an array of available control solutions. The control architecture is organized into an outer loop for translational dynamics and an inner loop for rotational dynamics, both governed by nonlinear equations of motion.
 
 ## 2. Prerequisites
 
