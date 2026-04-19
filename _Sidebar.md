@@ -9,7 +9,7 @@
 - [How to Set Up A New UAV](How-to-Set-Up-A-New-UAV)
 
 ## 🧪 Examples & Tutorials
-- [How to Use the Simulator](how-to-use-simulator)
+- [How to Use the Simulator](User-guide)
 
 ## 📑 Publications
 - [Related Publications](publications)
