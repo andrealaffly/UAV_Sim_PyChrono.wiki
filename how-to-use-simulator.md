@@ -1,4 +1,4 @@
-# UAV Simulator Usage Guide
+# UAV Simulator User Guide
 
 This guide explains how to run and customize the core PyChrono-based UAV simulator in this repository.
 
