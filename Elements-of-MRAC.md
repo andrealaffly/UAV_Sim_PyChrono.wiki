@@ -214,10 +214,10 @@ $$
 - $\varepsilon > 0$ is user-defined
 - ${\rm diag}(\cdot)$ denotes a diagonal matrix obtained from its square matrix argument.
 
-The function $h(\cdot)$ defines the ellpsoid
+The function $h(\cdot)$ defines the ellipsoid
 
 $$
-	\overline{\Omega}_1 \triangleq \left\{k \in \mathbb{R}^{n+m+N} : h(k) \leq 1 \right \}
+	\overline{\Omega}_1 \triangleq \left \{k \in \mathbb{R}^{n+m+N} : h(k) \leq 1 \right \}
 $$
 
 centered in $k_{\rm e}$ and whose semi-major axes are given by the components of $s$.
