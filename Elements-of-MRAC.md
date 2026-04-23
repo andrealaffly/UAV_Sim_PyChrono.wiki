@@ -42,6 +42,7 @@ It suffices to assume that $x(t)$ is known for all $t \geq t_0$.
 ---------------------------------
 
 To this goal, classical MRAC systems set
+
 $$
 	u(t) = \phi(\hat{K}(t),\pi(t)), \quad t \geq t_0,
 $$
