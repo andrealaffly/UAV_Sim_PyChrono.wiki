@@ -11,6 +11,7 @@
 ## 🧪 Examples & Tutorials
 - [How to Use the Simulator](User-guide)
 - [Fundamentals of classical and robust MRAC systems theory](https://lafflitto.com/GitHub/Classical_Robust_MRAC.pdf)
+- [Fundamentals of two-layer MRAC systems theory](https://lafflitto.com/GitHub/Two_Layer_MRAC.pdf)
 
 ## 📑 Publications
 - [Related Publications](publications)
