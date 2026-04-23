@@ -217,7 +217,7 @@ $$
 The function $h(\cdot)$ defines the ellipsoid
 
 $$
-\overline{\Omega}_1 \triangleq \{ k \in \mathbb{R}^{n+m+N} : h(k) \leq 1 \}
+\overline{\Omega}_1 \triangleq \{\, k \in \mathbb{R}^{n+m+N} \mid h(k) \leq 1 \,\}
 $$
 
 centered in $k_{\rm e}$ and whose semi-major axes are given by the components of $s$.
