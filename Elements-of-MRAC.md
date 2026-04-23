@@ -20,7 +20,7 @@ where
 - $\Theta \in \mathbb{R}^{N \times m}$ is unknown 
 - $\Phi(t,x) \in \mathbb{R}^N$ denotes the regressor vector
 
-The primary goal of MRAC systems is to steer the plant state toward the trajectory of the refence model 
+The primary goal of MRAC systems is to steer the plant state toward the trajectory of the reference model 
 
 $$
     \dot{x}_{\rm ref}(t) = A_{\rm ref}x_{\rm ref}(t) + B_{\rm ref}r_{\rm cmd}(t),\quad x_{\rm ref}(t_0) = x_{\rm ref,0}, \quad{} t \geq t_0,
