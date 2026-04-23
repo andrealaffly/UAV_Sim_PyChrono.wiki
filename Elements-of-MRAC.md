@@ -58,7 +58,7 @@ $$
 - the *adaptive gain* $\hat{K}(\cdot)$ verifies the *adaptive law*
 
 $$
-		\dot{\hat{K}}(t) =	- \Gamma \pi(t) e^{\rm T}(t) P B, \quad \hat{K}(t_0) = \hat{K}_0, \quad t \geq t_0,
+		\dot{\hat{K}}(t) = - \Gamma \pi(t) e^{\rm T}(t) P B, \quad \hat{K}(t_0) = \hat{K}_0, \quad t \geq t_0,
 $$
 
 - $\Gamma \succ 0_{(n+m+N) \times (n+m+N)}$ denotes the *adaptive rate matrix*, which is user-defined
@@ -109,17 +109,17 @@ Classical MRAC guarantees
 ⚠️ **Disclaimer**
 
 It is impossible to solve the matching conditions since $A$ and $\Lambda$ are unknown.
-However, the structure of $A$ (*i.e.*, the location of its zeros) is usually known and we know that $\Lambda$ is diagonal and positive-definite.
+However, the structure of $A$ (*i.e.*, the location of its zeros) is usually known, and we know that $\Lambda$ is diagonal and positive-definite.
 Thus, the existence of solutions to the matching conditions can usually be safely assumed. 
 
-The matching conditions are needed to verify compatibility between the plant model and the reference model.
-Here is a simple exmple, if the plant model captures the dynamics of a car and the reference model captures the dynamics of an airplane, the matching conditions can not be verified because a car is unable to take off.
+The matching conditions are necessary to verify compatibility between the plant and reference models.
+Here is a simple example: if the plant model captures the dynamics of a car and the reference model captures the dynamics of an airplane, the matching conditions cannot be verified because a car cannot take off.
 
 ---------------------------------
 
 
 ## 2. Robust MRAC
-It is unlikely that all nonlinear uncertainties and external disturbaces are captured by the term $\Theta^{\rm T} \Phi(t,x)$ for all $(t,x) \in [t_0,\infty) \times \mathbb{R}^n$.
+It is unlikely that all nonlinear uncertainties and external disturbances are captured by the term $\Theta^{\rm T} \Phi(t,x)$ for all $(t,x) \in [t_0,\infty) \times \mathbb{R}^n$.
 
 In practice, plant models are more realistically captured by
 
@@ -131,7 +131,7 @@ where
 
 - $\xi : [t_0,\infty) \to \mathbb{R}^n$ denotes the *unmatched uncertainty*
 
-Applying classical MRAC in the presence of an unmatched uncertainty may be catastrophic: the adaptive gains may diverge. For this reason, multiple robustifications of MRAC have been developed.
+Applying classical MRAC in the presence of unmatched uncertainty can be catastrophic: adaptive gains may diverge. For this reason, multiple robustifications of MRAC have been developed.
 
 In this simulator, we employ a combination of the *dead-zone modification of MRAC* and *continuous convex projection operator*. 
 In particular, we consider the control law 
@@ -159,8 +159,8 @@ $$
 
 - $\epsilon_0 \triangleq 2 \dfrac{\lambda_{\max}(P)}{\lambda_{\max}(Q)}$
 - $\delta \in (0,1)$ is user-defined
-- $\lambda_{\max}(\cdot)$ denotes the eigenvalue of its matrix argument with largest real part
-- $\lambda_{\min}(\cdot)$ denotes the eigenvalue of its matrix argument with smallest real part
+- $\lambda_{\max}(\cdot)$ denotes the eigenvalue of its matrix argument with the largest real part
+- $\lambda_{\min}(\cdot)$ denotes the eigenvalue of its matrix argument with the smallest real part
 - $\overline{\xi} \geq \Vert \xi(t) \Vert$ denotes an upper bound on the unmatched uncertainty for all $t \geq t_0$, which is user-defined.
 
 The *matrix continuous convex projection operator* is defined as
@@ -238,8 +238,8 @@ This robust adaptive MRAC system guarantees
 ## 3 Additional Reading Material
  For additional information, see
  
-- Ch. 3 of *Robust Adaptive Control and Observation -- Theory to implementation* for a detailed discussion on the classical MRAC system and to tune this control system
-- Ch. 7 of *Robust Adaptive Control and Observation -- Theory to implementation* for a detailed discussion on robust MRAC systems and to tune these control systems
+- Ch. 3 of *Robust Adaptive Control and Observation -- Theory to Implementation* for a detailed discussion on the classical MRAC system and to tune this control system
+- Ch. 7 of *Robust Adaptive Control and Observation -- Theory to Implementation* for a detailed discussion on robust MRAC systems and to tune these control systems
 
 ## 4 Implementation
 
