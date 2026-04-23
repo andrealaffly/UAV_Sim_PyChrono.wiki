@@ -10,6 +10,7 @@
 
 ## 🧪 Examples & Tutorials
 - [How to Use the Simulator](User-guide)
+- [Fundamentals of classical and robust MRAC systems](Elements of MRAC)
 
 ## 📑 Publications
 - [Related Publications](publications)
