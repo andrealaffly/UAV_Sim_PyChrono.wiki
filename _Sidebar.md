@@ -10,6 +10,7 @@
 
 ## 🧪 Examples & Tutorials
 - [How to Use the Simulator](User-guide)
+- [Structure of This Simulator](https://lafflitto.com/GitHub/simulator_outlook.pdf)
 - Fundamentals of adaptive control
   - [Classical and robust MRAC](https://lafflitto.com/GitHub/Classical_Robust_MRAC.pdf)
   - [Two-layer MRAC](https://lafflitto.com/GitHub/Two_Layer_MRAC.pdf)
