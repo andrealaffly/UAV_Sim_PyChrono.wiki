@@ -10,7 +10,7 @@
 
 ## 🧪 Examples & Tutorials
 - [How to Use the Simulator](User-guide)
-- [Fundamentals of classical and robust MRAC systems theory](Elements-of-MRAC)
+- [Fundamentals of classical and robust MRAC systems theory](https://lafflitto.com/GitHub/Classical_Robust_MRAC.pdf)
 
 ## 📑 Publications
 - [Related Publications](publications)
