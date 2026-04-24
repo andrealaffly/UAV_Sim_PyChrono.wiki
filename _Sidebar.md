@@ -10,11 +10,11 @@
 
 ## 🧪 Examples & Tutorials
 - [How to Use the Simulator](User-guide)
-- [Structure of the UAV Control System](https://lafflitto.com/GitHub/simulator_outlook.pdf)
+- [Structure of the UAV Control System](https://lafflitto.com/GitHub/simulator_outlook.html)
 - Fundamentals of adaptive control
-  - [Classical and robust MRAC](https://lafflitto.com/GitHub/Classical_Robust_MRAC.pdf)
-  - [Two-layer MRAC](https://lafflitto.com/GitHub/Two_Layer_MRAC.pdf)
-  - [Hybrid MRAC](https://lafflitto.com/GitHub/Hyrbid_MRAC.pdf)
+  - [Classical and robust MRAC](https://lafflitto.com/GitHub/Classical_Robust_MRAC.html)
+  - [Two-layer MRAC](https://lafflitto.com/GitHub/Two_Layer_MRAC.html)
+  - [Hybrid MRAC](https://lafflitto.com/GitHub/Hyrbid_MRAC.html)
 
 ## 📑 Publications
 - [Related Publications](publications)
