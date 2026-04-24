@@ -15,6 +15,7 @@
   - [Classical and robust MRAC](https://lafflitto.com/GitHub/Classical_Robust_MRAC.html)
   - [Two-layer MRAC](https://lafflitto.com/GitHub/Two_Layer_MRAC.html)
   - [Hybrid MRAC](https://lafflitto.com/GitHub/Hyrbid_MRAC.html)
+  - [Hybrid two-layer MRAC](https://lafflitto.com/GitHub/Hybrid_2L_MRAC.html)
 
 ## 📑 Publications
 - [Related Publications](publications)
