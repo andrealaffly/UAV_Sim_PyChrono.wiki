@@ -14,6 +14,7 @@
 - Fundamentals of adaptive control
   - [Classical and robust MRAC](https://lafflitto.com/GitHub/Classical_Robust_MRAC.pdf)
   - [Two-layer MRAC](https://lafflitto.com/GitHub/Two_Layer_MRAC.pdf)
+  - [Hybrid MRAC](https://lafflitto.com/GitHub/Hyrbid_MRAC.pdf)
 
 ## 📑 Publications
 - [Related Publications](publications)
