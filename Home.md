@@ -41,14 +41,7 @@ The principal investigator of ACSL (Advanced Control Systems Lab) at Virginia Te
 
 > Payloads connected to the UAV by flexible ropes can be included. Chrono's finite-element analysis tools guarantee high-quality simulations
 
-> A growing set of control systems, which includes
-
-* Proportional-integral-derivative control
-* Robust model reference adaptive control
-* Robust two-layer model reference adaptive control (https://lafflitto.com/Documents/LAfflitto_MRAC_Prescribed_Performance.pdf)
-* Robust funnel model reference adaptive control with variable constraints (https://lafflitto.com/Documents/LAfflitto_2026_AIAA_SciTech_Paper.pdf)
-* Robust model reference adaptive control for hybrid plant models (https://lafflitto.com/Documents/LAfflitto_MRAC_nonlinear_time_varying_hybrid.pdf)
-* Robust two-layer model reference adaptive control for hybrid plant models (https://lafflitto.com/Documents/LAfflitto_Two_Layer_Hybrid_MRAC.pdf)
+> A growing set of control systems, which includes. See the "Examples & Tutorials" Section
 
 ---
 
