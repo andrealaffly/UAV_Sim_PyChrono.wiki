@@ -17,6 +17,7 @@
   - [Hybrid MRAC](https://lafflitto.com/GitHub/Hyrbid_MRAC.html)
   - [Hybrid two-layer MRAC](https://lafflitto.com/GitHub/Hybrid_2L_MRAC.html)
   - [Variable structure MRAC](https://lafflitto.com/GitHub/Variable_Structure_MRAC.html)
+  - [Constrained MRAC](https://lafflitto.com/GitHub/Constrained_MRAC.html)
 
 ## 📑 Publications
 - [Related Publications](publications)
