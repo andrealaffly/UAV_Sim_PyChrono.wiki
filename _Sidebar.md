@@ -18,7 +18,7 @@
   - [Hybrid two-layer MRAC](https://lafflitto.com/GitHub/Hybrid_2L_MRAC.html)
   - [Variable structure MRAC](https://lafflitto.com/GitHub/Variable_Structure_MRAC.html)
   - [Constrained MRAC](https://lafflitto.com/GitHub/Constrained_MRAC.html)
-- [Tunning MRAC with Genetic Algorithms](GA-tuner-workflow)
+- [Tunning Control Systems with Genetic Algorithms](GA-tuner-workflow)
 
 ## 📑 Publications
 - [Related Publications](publications)
