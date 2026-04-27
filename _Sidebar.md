@@ -11,7 +11,6 @@
 ## 🧪 Examples & Tutorials
 - [How to Use the Simulator](User-guide)
 - [Structure of the UAV Control System](https://lafflitto.com/GitHub/pychrono-guide.pdf)
-- [Tunning MRAC with Genetic Algorithms](GA-tuner-workflow)
 - Fundamentals of adaptive control
   - [Classical and robust MRAC](https://lafflitto.com/GitHub/Classical_Robust_MRAC.html)
   - [Two-layer MRAC](https://lafflitto.com/GitHub/Two_Layer_MRAC.html)
@@ -19,6 +18,7 @@
   - [Hybrid two-layer MRAC](https://lafflitto.com/GitHub/Hybrid_2L_MRAC.html)
   - [Variable structure MRAC](https://lafflitto.com/GitHub/Variable_Structure_MRAC.html)
   - [Constrained MRAC](https://lafflitto.com/GitHub/Constrained_MRAC.html)
+- [Tunning MRAC with Genetic Algorithms](GA-tuner-workflow)
 
 ## 📑 Publications
 - [Related Publications](publications)
