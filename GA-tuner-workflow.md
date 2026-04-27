@@ -274,7 +274,7 @@ Typical columns:
 - `sigma`
 - `mu_star_conf`
 
-![Morris Output](Images/Morris_output_example.png)
+![Morris Output](images/Morris_output_example.png)
 
 ## 10. Reading the Results Correctly
 
