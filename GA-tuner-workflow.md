@@ -1,5 +1,12 @@
 # UAV Controller Tuning & Sensitivity Analysis Guide
 
+This simulator allows automated tuning of the controller's gains in simulation using Genetic Algorithms.
+
+Some controllers involve a large number of user-defined tunable gains.  This simulator allows a sensitivity analysis of these gains using 
+
+- Morris method
+- Sobol' method (Variance-based sensitivity analysis)
+
 **(Integrated GA Tuner + SALib Sensitivity Workflow)**
 
 This document provides a complete workflow for **analyzing, selecting, and optimizing UAV controller parameters** using:
