@@ -1,22 +1,23 @@
 # UAV Controller Tuning & Sensitivity Analysis Guide
 
-This simulator allows automated tuning of the controller's gains in simulation using Genetic Algorithms.
+This simulator allows automated tuning of the controller's gains in simulation using genetic algorithms (GAs).
 
 Some controllers involve a large number of user-defined tunable gains.  This simulator allows a sensitivity analysis of these gains using 
 
 - Morris method
 - Sobol' method (Variance-based sensitivity analysis)
 
+The sensitivity analysis is performed via [SALib](https://salib.readthedocs.io/en/latest/).
+
+The GA-based tuning is performed via [DEAP](https://deap.readthedocs.io/en/master/) and [PYMOO](https://pymoo.org/)
+
 **(Integrated GA Tuner + SALib Sensitivity Workflow)**
 
-This document provides a complete workflow for **analyzing, selecting, and optimizing UAV controller parameters** using:
+Thus, we propose the following approach:
 
-* **Sensitivity Analysis (Morris + Sobol via SALib)**
-* **Genetic Algorithm (GA) Tuning (DEAP/PYMOO-based)**
+1. Use the sensitivity analysis tool to select a subset of tunable parameters of high-impact on the closed-loop system's performance in `acsl_pychrono/ga_tuner/ga_config/param_config.py`.
 
-First use the Sensitivity analysis tool to select compact, high-impact parameter subsets for the GA tuner config on `acsl_pychrono/ga_tuner/ga_config/param_config.py`.
-
-Then use the GA tuner API to optimize the selected controller gains.
+2. Use the GA tuner API (Application Programming Interface) to optimize the selected controller gains.
 
 ## What this guide covers
 - [Prerequisites](#1-prerequisites)
