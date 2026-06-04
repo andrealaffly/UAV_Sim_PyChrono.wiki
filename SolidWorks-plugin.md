@@ -114,6 +114,8 @@ This example uses a quadrotor biplane designed at the Advanced Control Systems L
 
 - **Remove the propellers** from the final assembly file you have created for the UAV.
 - **Export the assembly file** for the entire model as a single part (without propellers).
+- **IMPORTANT USE Y-UP AND X-FRONT FOR EVERY COMPONENT!!** Solidworks and Chrono use the default Y-up reference frame, namely the Y-axis pointing up and the X-axis pointing to the front, so the model definition must follow this convention for every part to be included in the final assembly.
+- If a solidworks part (e.g. chasis, box, etc.) is defined with a different convention, (e.g. Y-axis pointing up and X-axis poiting to the left) the plugin will rotate the visual shape and the inertia of the component simultaneously with the respective quaternion creating a dependency between the visual model and its inertia, and this will propagate to the final assembly regardless if it is properly defined (Y-up and X-Front), creating many smulation issues.
 
 ### 2. Simplify the Exported Part
 
@@ -194,7 +196,9 @@ This example uses a quadrotor biplane designed at the Advanced Control Systems L
 ### 6. Create a New Assembly for the creation of the Chrono assets
 
 - **Open a new assembly file.**
+- **IMPORTANT USE Y-UP AND X-FRONT!!!** parts and the final assembly must be created following the y-up chrono standar.
 - **Import the propellers** according to their real-life positions.
+- **IMPORTANT!!** be consistent with the definition of the propellers, reference frames and motor positions for the mixer matrix, namely, Coordinate System1 should correspond to propeller<1> and so on, mismatches on the numbering (specially on the mixer matrix) will generate simulation issues.
 
 ### 7. Mate Propellers to Drone Body
 
