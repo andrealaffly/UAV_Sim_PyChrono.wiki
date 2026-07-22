@@ -11,6 +11,21 @@
 ---
 
 ### 2026
+
+- **May 2026**
+   - Mattia Gramuglia, one of the contributors of UAV_Sim_PyChrono, graduated with a Ph.D. degree in mechanical engineering.
+   - UAV_Sim_PyChrono can now be called as a function by another Python script. Now, the task of comparing the performance of different UAVs in the same mission and the performance of the same UAV in different missions is streamlined.
+
+- **April 2026**
+  - A command-line interface has been added to the main function, streamlining the interface with the code. Missions can now be changed dynamically through command-line flags.
+   - A utility function streamlines the process of including new UAVs and helps users create new vehicles.
+
+- **March 2026**
+  Genetic algorithms are now available to tune all available control systems, provided some hot start. 
+
+- **February 2026**
+  The import of new UAV models has been streamlined through dedicated modules for each vehicle. Each UAV is endowed with specific parameters. 3 quadcopter UAVs and 1 X8-UAV are now available. 
+
 - **January 2026**
   The paper [A Robust Multi-Constraint Funnel MRAC System with Applications to Autonomous Multi-Rotor UAVs Transporting Payloads Connected by Ropes](https://lafflitto.com/Documents/LAfflitto_2026_AIAA_SciTech_Paper.pdf) by M. Gramuglia and A. L'Afflitto, is presented at the AIAA SciTech in Orlando, FL.
 
