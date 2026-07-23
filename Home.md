@@ -45,6 +45,14 @@ The principal investigator of ACSL (Advanced Control Systems Lab) at Virginia Te
 
 ---
 
+# ♊ About a Similar Project
+
+This project closely mimics the [ACSL_Chrono_Simulator](https://github.com/andrealaffly/acsl-chrono-simulator) project. 
+Presently, this codebase implements a larger library of control systems and allows for auto-tuning of control systems using genetic algorithms. 
+In the future, these projects will be merged into a single framework; stay tuned!
+
+---
+
 # 🤝 Get Involved
 
 We hope the **aerospace community** and the **controls community** may find this project useful. Please:
