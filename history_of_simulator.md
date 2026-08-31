@@ -12,6 +12,9 @@
 
 ### 2026
 
+- **Aug 2026**
+   - RKHS (Reproducing Kernel Hilbert Space) was implemented for MRAC, TwoLayerMRAC, HybridMRAC and HybridTwoLayerMRAC controllers.
+
 - **May 2026**
    - Mattia Gramuglia, one of the contributors of UAV_Sim_PyChrono, graduated with a Ph.D. degree in mechanical engineering.
    - UAV_Sim_PyChrono can now be called as a function by another Python script. Now, the task of comparing the performance of different UAVs in the same mission and the performance of the same UAV in different missions is streamlined.
