@@ -19,6 +19,7 @@
   - [Variable structure MRAC](https://lafflitto.com/GitHub/Variable_Structure_MRAC.html)
   - [Constrained MRAC](https://lafflitto.com/GitHub/Constrained_MRAC.html)
 - [Tunning Control Systems via Genetic Algorithms](GA-tuner-workflow)
+- [Software and Hardware in the Loop (SIL & HIL)](https://github.com/xavier1cas/acsl_sil_ws)
 
 ## 📑 Publications
 - [Related Publications](publications)
